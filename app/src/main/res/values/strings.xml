@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DatePickerDemo</string>
+    <string name="btn_show_date">Show Selected Date</string>
+
+    <string name="title_user_info">STEP 1: USER INFO</string>
+    <string name="hint_name">Enter Name</string>
+    <string name="label_male">Male</string>
+    <string name="label_female">Female</string>
+
+    <string name="title_category">STEP 2: CATEGORY SELECTION</string>
+    <string name="label_spinner_prompt">Select Category</string>
+    <string name="label_agree">I agree to the terms</string>
+
+    <string name="title_schedule">STEP 3: SCHEDULE TIME</string>
+    <string name="btn_next">Next Step</string>
+</resources>
